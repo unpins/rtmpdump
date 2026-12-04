@@ -86,6 +86,9 @@
       inherit self;
       dnsFallback = true; # resolves hostnames; opt into the Android DNS fallback
       name = "rtmp";
+      # the tools are GPL-2.0-or-later; OpenSSL 3 (Apache-2.0) makes the
+      # binary GPL-3.0-or-later.
+      license = "GPL-3.0-or-later";
       smoke = [ "--unpin-program=rtmpdump" "--help" ];
       smokePattern = "^RTMPDump v[0-9]+\\.[0-9]+";
 
